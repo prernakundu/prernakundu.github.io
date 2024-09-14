@@ -73,7 +73,7 @@ google:
   search_engine_id       : # YOUR_SEARCH_ENGINE_ID
   instant_search         : # false (default), true
 # SEO Related
-google_site_verification : googled6de8f318e0f38f2.html
+google_site_verification : aah7KgOn587nE4-3n4Ubc7iQScnQB4WryoZ9x0ZmgYU
 bing_site_verification   :
 naver_site_verification  :
 yandex_site_verification :
@@ -295,3 +295,7 @@ compress_html:
   clippings: all
   ignore:
     envs: development
+
+# Optional settings #
+
+enable_google_verification: true # enables google site verification
