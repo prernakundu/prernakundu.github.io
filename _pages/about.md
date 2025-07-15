@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I'm a PhD Candidate in Economics at the [Vancouver School of Economics](https://economics.ubc.ca), University of British Columbia. My research is in development economics and behavioral economics. I am a 2025-2027 PhD Fellow at the [Stone Centre on Wealth and Income Inequality at UBC][https://stonecentre.economics.ubc.ca/]. 
+I'm a PhD Candidate in Economics at the [Vancouver School of Economics](https://economics.ubc.ca), University of British Columbia. My research is in development economics and behavioral economics. I am a 2025-2027 PhD Fellow at the [Stone Centre on Wealth and Income Inequality at UBC](https://stonecentre.economics.ubc.ca/). 
 
 I have a Bachelor's degree in Economics from Shri Ram College of Commerce, Delhi University, and a Master's degree in Economics from the Delhi School of Economics.
 
