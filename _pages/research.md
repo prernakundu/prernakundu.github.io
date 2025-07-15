@@ -29,13 +29,13 @@ author_profile: true
 ### Works in Progress 
 <ul>
    <li>
-      <strong> Women’s Seclusion in Rural India: Mobility, Mental Health and Work </strong>
+      Women’s Seclusion in Rural India: Mobility, Mental Health and Work
     </li>
     <li>
-      <strong>Inheritance and Culture: Legal Reform and Women’s Land Ownership (with <a href = "https://sites.google.com/view/sankalpsharma/home?authuser=0">Sankalp Sharma</a>) </strong>
+     Inheritance and Culture: Legal Reform and Women’s Land Ownership (with <a href = "https://sites.google.com/view/sankalpsharma/home?authuser=0">Sankalp Sharma</a>)
     </li>
     <li>
-      <strong>Trade and Credit Frictions in Rural Land Markets (with <a href = "https://sites.google.com/view/sankalpsharma/home?authuser=0">Sankalp Sharma</a>) </strong>
+    Trade and Credit Frictions in Rural Land Markets (with <a href = "https://sites.google.com/view/sankalpsharma/home?authuser=0">Sankalp Sharma</a>) 
     </li>
 </ul>
 
@@ -43,7 +43,7 @@ author_profile: true
 
 <ul>
   <li>
-    <em>“Women, Academia, and Economics: A Five-Decade Perspective from India”</em> (with Kadambari Shah)
+    Women, Academia, and Economics: A Five-Decade Perspective from India (with Kadambari Shah)
     <p>In preparation for <em>History of Gender and Feminist Economics in South Asia</em>, 
        Rajshree Bedamatta and Ritwika Patgiri (editors), Routledge.</p>
   </li>
