@@ -44,16 +44,14 @@ author_profile: true
 <ul>
   <li>
     Women, Academia, and Economics: A Five-Decade Perspective from India (with Kadambari Shah)
-    <p>In preparation for <em>History of Gender and Feminist Economics in South Asia</em>, 
-       Rajshree Bedamatta and Ritwika Patgiri (editors), Routledge.</p>
+    <p>In preparation for "History of Gender and Feminist Economics in South Asia", 
+       Rajshree Bedamatta and Ritwika Patgiri (editors), <em> Routledge </em>.</p>
   </li>
   <li>
-    <strong>
       <a href="https://theprint.in/opinion/indians-vote-on-caste-religion-because-they-lack-information-on-mp-mla-performance-study/400141/" 
          target="_blank">
         Can information lead to better voting decisions? Evidence from information campaigns in India
       </a>
-    </strong>
     <p><em>The Print, April 20th, 2020</em></p>
   </li>
 </ul>
