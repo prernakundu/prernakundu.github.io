@@ -32,10 +32,10 @@ author_profile: true
       <strong> Women’s Seclusion in Rural India: Mobility, Mental Health and Work </strong>
     </li>
     <li>
-      <strong>Inheritance and Culture: Legal Reform and Women’s Land Ownership (with [Sankalp Sharma][https://sites.google.com/view/sankalpsharma/home?authuser=0]) </strong>
+      <strong>Inheritance and Culture: Legal Reform and Women’s Land Ownership (with <a href = "https://sites.google.com/view/sankalpsharma/home?authuser=0">Sankalp Sharma</a>) </strong>
     </li>
     <li>
-      <strong>Trade and Credit Frictions in Rural Land Markets (with [Sankalp Sharma][https://sites.google.com/view/sankalpsharma/home?authuser=0]) </strong>
+      <strong>Trade and Credit Frictions in Rural Land Markets (with <a href = "https://sites.google.com/view/sankalpsharma/home?authuser=0">Sankalp Sharma</a>) </strong>
     </li>
 </ul>
 
