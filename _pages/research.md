@@ -45,13 +45,13 @@ author_profile: true
     <p>In preparation for "History of Gender and Feminist Economics in South Asia", 
        Rajshree Bedamatta and Ritwika Patgiri (editors), <em> Routledge </em>.</p>
   </li>
-  <li>
-        Can information lead to better voting decisions? Evidence from information campaigns in India
-         <summary>
-    <a href=""https://theprint.in/opinion/indians-vote-on-caste-religion-because-they-lack-information-on-mp-mla-performance-study/400141/" 
-         target="_blank">Article</a> | 
-    <em>>The Print, April 20th, 2020</em>
-  </summary>
+ <li>
+    Can information lead to better voting decisions? Evidence from information campaigns in India
+    <p>
+      <a href="https://theprint.in/opinion/indians-vote-on-caste-religion-because-they-lack-information-on-mp-mla-performance-study/400141/" 
+         target="_blank">Article</a> |
+      <em>The Print, April 20th, 2020</em>
+    </p>
   </li>
 </ul>
 
