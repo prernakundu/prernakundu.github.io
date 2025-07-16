@@ -8,9 +8,7 @@ author_profile: true
 ### Publications
 
 <p style="margin-bottom:0.5em; margin-top:1em;">
-  <a href="https://academic.oup.com/restud/advance-article/doi/10.1093/restud/rdaf026/8116449" target="_blank">
-    <b style="color: navy;">Creating Cohesive Communities: A Youth Camp Experiment in India</b>
-  </a>
+ Creating Cohesive Communities: A Youth Camp Experiment in India 
   (with <a href="https://sites.google.com/view/arkadevghosh/home?authuser=0" target="_blank">Arkadev Ghosh</a>, 
         <a href="https://garethnellis.github.io/" target="_blank">Gareth Nellis</a>,  
         <a href="https://mattlowe.site/" target="_blank">Matt Lowe</a>)
