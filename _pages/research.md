@@ -46,7 +46,7 @@ author_profile: true
        Rajshree Bedamatta and Ritwika Patgiri (editors), <em> Routledge </em>.</p>
   </li>
  <li>
-    Can information lead to better voting decisions? Evidence from information campaigns in India
+    Can Information Lead to Better Voting Decisions? Evidence from Information Campaigns in India
     <p>
       <a href="https://theprint.in/opinion/indians-vote-on-caste-religion-because-they-lack-information-on-mp-mla-performance-study/400141/" 
          target="_blank">Article</a> |
