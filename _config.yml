@@ -109,17 +109,13 @@ author:
   name             : "Prerna Kundu"
   avatar           : "profile.jpg"
   bio: "PhD Candidate in Economics, University of British Columbia<br><br style='line-height: 1em;'>Founder, Women in Econ/Policy"
-  links:
-    - label: "Twitter"
-      icon: "twitter"
-      url: "https://twitter.com/prerna394"
   #location         : #"Somewhere"
   email            : "prerna96.kundu@gmail.com"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   github           : 
   gitlab           : 
   linkedin         : "prernakundu"
-  twitter          : 
+  twitter          : "prerna394"
   vine             :
   weibo            :
   xing             :
