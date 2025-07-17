@@ -33,7 +33,7 @@ author_profile: true
      Inheritance and Culture: Legal Reform and Women’s Land Ownership (with <a href = "https://sites.google.com/view/sankalpsharma/home?authuser=0">Sankalp Sharma</a>)
     </li>
     <li>
-    Trade and Credit Frictions in Rural Land Markets (with <a href = "https://sites.google.com/view/sankalpsharma/home?authuser=0">Sankalp Sharma</a>) 
+    Culture, Trade, and Credit in Rural Land Markets (with <a href = "https://sites.google.com/view/sankalpsharma/home?authuser=0">Sankalp Sharma</a>) 
     </li>
 </ul>
 
