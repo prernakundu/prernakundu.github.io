@@ -30,16 +30,21 @@ author_profile: true
       Women’s Seclusion in Rural India: Mobility, Mental Health and Work
     </li>
     <li>
-     Inheritance and Culture: Legal Reform and Women’s Land Ownership (with <a href = "https://sites.google.com/view/sankalpsharma/home?authuser=0">Sankalp Sharma</a>)
-    </li>
-    <li>
-    Culture, Trade, and Credit in Rural Land Markets (with <a href = "https://sites.google.com/view/sankalpsharma/home?authuser=0">Sankalp Sharma</a>) 
+     Inheritance and Culture: Legal Reform and Women’s Land Ownership in India (with <a href = "https://sites.google.com/view/sankalpsharma/home?authuser=0">Sankalp Sharma</a>)
     </li>
 </ul>
 
 ### Other Writing
 
 <ul>
+ <li>
+  How Youth Camps Helped Build Social Cohesion in India (with Arkadev Ghosh, Gareth Nellis, and Matt Lowe)
+  <p> 
+   <a href = "https://voxdev.org/topic/institutions-political-economy/how-youth-camps-helped-build-social-cohesion-india" target ="_blank"> Article </a> | 
+   <em> VoxDev, October 22nd, 2025 </em>
+  </p>
+ </li>
+ 
   <li>
     Women, Academia, and Economics: A Five-Decade Perspective from India (with Kadambari Shah)
     <p>In preparation for "History of Gender and Feminist Economics in South Asia", 
