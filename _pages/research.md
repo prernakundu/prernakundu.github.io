@@ -52,6 +52,8 @@ but not systematically moderated by social norms. These findings suggest that le
 ownership patterns, but their substantive impact depends on institutional and human capital capacity, and may not
 meaningfully shift entrenched gender hierarchies
   </p>
+ <summary> 
+ Presentations: AECGD (ISI Delhi) 2025, ASREC 2026, World Bank Land and Property Research Conference 2026 </summary>
 </details>
 
 
