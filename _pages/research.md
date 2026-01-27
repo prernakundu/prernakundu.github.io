@@ -24,13 +24,41 @@ author_profile: true
   </p>
 </details>
 
+### Working Papers
+
+<p style="margin-bottom:0.5em; margin-top:1em;">
+ Can Inheritance Reform Change Custom? Evidence on Female Land Ownership from India
+  (with <a href="[https://sites.google.com/view/arkadevghosh/home?authuser=0](https://sites.google.com/view/sankalpsharma/home?authuser=0)" target="_blank">Sankalp Sharma</a>)
+</p>
+<details>
+  <summary>
+    Abstract | 
+   <em> Draft Available on Request </em>
+  </summary>
+  <p style="margin-top:0.5em; text-align: justify;">
+    We estimate the causal impact of the Hindu Succession Amendment Act (HSAA) of 2005 on daughters’ agricultural
+landownership in India using a difference-in-differences design that exploits religious variation in the law’s
+applicability. The reform granted Hindu, Sikh, and Jain women equal coparcenary inheritance rights, while Muslims
+and Christians remained unaffected. We analyze 1.36 million digitized land records from Haryana between
+2001 and 2023. Using natural language processing to infer the gender and religion of landowners and match siblings
+by paternal identifiers, we demonstrate that the HSAA has significantly increased the inclusion of daughters
+on land titles. The number of sisters listed per plot increased by 0.18, a 142% rise over the control mean, and the
+probability of any sister ownership increased by 1.4 percentage points (13%). Average sister ownership shares
+rose by 1.9 percentage points (33%), suggesting limited redistribution of control over assets. The increase in the
+number of sisters listed as owners holds even when comparing ownership changes within the same plot over time,
+while extensive margin and share outcomes appear to reflect broader shifts within religious groups rather than
+plot-level changes. Results were stronger in areas with higher overall literacy and better administrative infrastructure,
+but not systematically moderated by social norms. These findings suggest that legal reforms can alter formal
+ownership patterns, but their substantive impact depends on institutional and human capital capacity, and may not
+meaningfully shift entrenched gender hierarchies
+  </p>
+</details>
+
+
 ### Works in Progress 
 <ul>
    <li>
-      Women’s Seclusion in Rural India: Mobility, Mental Health and Work
-    </li>
-    <li>
-     Inheritance and Culture: Legal Reform and Women’s Land Ownership in India (with <a href = "https://sites.google.com/view/sankalpsharma/home?authuser=0">Sankalp Sharma</a>)
+      Women's Mobility and Norm Spillovers in Rural Haryana (with <a href = "https://kalyanic.weebly.com/">Kalyani Chaudhuri</a> and <a href = "https://economics.uchicago.edu/directory/ragini-jain">Ragini Jain</a>)
     </li>
 </ul>
 
