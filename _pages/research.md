@@ -83,8 +83,8 @@ Women's Mobility and Norm Spillovers in Rural Haryana (with <a href = "https://k
     <span class="other-writing-title">Women, Academia, and Economics: A Five-Decade Perspective from India (with Kadambari Shah)</span>
     <p>In preparation for "History of Gender and Feminist Economics in South Asia", 
        Rajshree Bedamatta and Ritwika Patgiri (editors), <em> Routledge </em>.</p>
-   </li>
- <li>
+  </li>
+  <li>
     <span class="other-writing-title">Can Information Lead to Better Voting Decisions? Evidence from Information Campaigns in India</span>
     <p>
       <a href="https://theprint.in/opinion/indians-vote-on-caste-religion-because-they-lack-information-on-mp-mla-performance-study/400141/" 
