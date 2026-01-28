@@ -1,8 +1,4 @@
 /*** Research page styles - scoped to the research page */
-.research-page {
-  font-size: 0.90em;
-}
-
 .research-page .research-section-title {
   font-size: 1.05rem;
   font-weight: 600;
@@ -41,3 +37,10 @@
 
 /* Make sure lists in Other Writing keep default spacing */
 .research-page ul { margin-top: 0.5em; }
+
+/* Match Other Writing titles to other section titles */
+.research-page .research-paper-title,
+.research-page .other-writing-title {
+  font-size: 1em;
+  font-weight: 600;
+}

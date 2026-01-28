@@ -26,7 +26,7 @@ author_profile: true
   </p>
 </details>
 <p class="research-meta"><em>Presentations:</em> AECGD (ISI Delhi) 2023, Advances in Field Economics (UChicago) 2023 
-Funding: <em>Funding:</em> JPAL Governance Initiative
+<em>Funding:</em> JPAL Governance Initiative
 </p>
 
 <h2 class="research-section-title">Working Papers</h2>
@@ -71,21 +71,21 @@ Women's Mobility and Norm Spillovers in Rural Haryana (with <a href = "https://k
 <h2 class="research-section-title">Other Writing</h2>
 
 <ul>
- <li>
-  How Youth Camps Helped Build Social Cohesion in India (with Arkadev Ghosh, Gareth Nellis, and Matt Lowe)
-  <p> 
-   <a href = "https://voxdev.org/topic/institutions-political-economy/how-youth-camps-helped-build-social-cohesion-india" target ="_blank"> Article </a> | 
-   <em> VoxDev, October 22nd, 2025 </em>
-  </p>
- </li>
+  <li>
+   <span class="other-writing-title">How Youth Camps Helped Build Social Cohesion in India (with Arkadev Ghosh, Gareth Nellis, and Matt Lowe)</span>
+   <p> 
+    <a href = "https://voxdev.org/topic/institutions-political-economy/how-youth-camps-helped-build-social-cohesion-india" target ="_blank"> Article </a> | 
+    <em> VoxDev, October 22nd, 2025 </em>
+   </p>
+  </li>
  
   <li>
-    Women, Academia, and Economics: A Five-Decade Perspective from India (with Kadambari Shah)
+    <span class="other-writing-title">Women, Academia, and Economics: A Five-Decade Perspective from India (with Kadambari Shah)</span>
     <p>In preparation for "History of Gender and Feminist Economics in South Asia", 
        Rajshree Bedamatta and Ritwika Patgiri (editors), <em> Routledge </em>.</p>
-  </li>
+   </li>
  <li>
-    Can Information Lead to Better Voting Decisions? Evidence from Information Campaigns in India
+    <span class="other-writing-title">Can Information Lead to Better Voting Decisions? Evidence from Information Campaigns in India</span>
     <p>
       <a href="https://theprint.in/opinion/indians-vote-on-caste-religion-because-they-lack-information-on-mp-mla-performance-study/400141/" 
          target="_blank">Article</a> |
