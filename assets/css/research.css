@@ -12,6 +12,11 @@
   margin-bottom: 0.5em;
 }
 
+.research-page .other-writing-title {
+  font-size: 1em;
+  font-weight: 600;
+}
+
 .research-page details summary {
   cursor: pointer;
   font-weight: 400;
@@ -37,10 +42,3 @@
 
 /* Make sure lists in Other Writing keep default spacing */
 .research-page ul { margin-top: 0.5em; }
-
-/* Match Other Writing titles to other section titles */
-.research-page .research-paper-title,
-.research-page .other-writing-title {
-  font-size: 1em;
-  font-weight: 600;
-}
