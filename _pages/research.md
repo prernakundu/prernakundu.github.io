@@ -5,9 +5,11 @@ permalink: /research/
 author_profile: true
 ---
 
+<div class="research-page">
+
 ### Publications
 
-<p style="margin-bottom:0.5em; margin-top:1em;">
+<p class="research-paper-title">
  Creating Cohesive Communities: A Youth Camp Experiment in India 
   (with <a href="https://sites.google.com/view/arkadevghosh/home?authuser=0" target="_blank">Arkadev Ghosh</a>, 
         <a href="https://garethnellis.github.io/" target="_blank">Gareth Nellis</a>,  
@@ -19,29 +21,25 @@ author_profile: true
     <a href="https://academic.oup.com/restud/advance-article/doi/10.1093/restud/rdaf026/8116449" target="_blank">Paper</a> | 
     <em>Review of Economic Studies, 2025</em>
   </summary>
-  <p style="margin-top:0.5em; text-align: justify;">
+  <p class="research-abstract">
     Non-family-based institutions for socializing young people may play a vital role in creating close-knit, inclusive communities. We study the potential for youth camps—integrating rituals, sports, and civics training—to strengthen intergroup cohesion. We randomly assigned Hindu and Muslim adolescent boys, from West Bengal, India, to 2-week camps or to a pure control arm. To isolate mechanisms, we cross-randomized collective rituals (such as singing the national anthem, wearing uniforms, chanting support during matches, and synchronous dancing) and the intensity of intergroup contact. We find that camps reduce ingroup bias, increase willingness to interact with outgroup members, and enhance psychological well-being. Campers continue to have twice as many outgroup friends than control participants 1 year after the camps ended. Meanwhile, additional camp elements have heterogeneous effects: rituals have more positive impacts for the Hindu majority than the Muslim minority, while higher intergroup contact backfires among Hindus but not Muslims. Our findings demonstrate that inclusive youth camps may be a powerful tool for bridging deep social divides. Yet, we also highlight the conceptual challenges in crafting optimal integrative camps that help all groups.
   </p>
 </details>
-<summary> 
- Presentations: AECGD (ISI Delhi) 2023, Advances in Field Economics (UChicago) 2023
-</summary>
-<summary> 
-Funding: JPAL Governance Initiative 
-</summary>
+<p class="research-meta"><em>Presentations:</em> AECGD (ISI Delhi) 2023, Advances in Field Economics (UChicago) 2023</p>
+<p class="research-meta"><em>Funding:</em> JPAL Governance Initiative</p>
 
 ### Working Papers
 
-<p style="margin-bottom:0.5em; margin-top:1em;">
+<p class="research-paper-title">
  Can Inheritance Reform Change Custom? Evidence on Female Land Ownership from India
-  (with <a href="[https://sites.google.com/view/arkadevghosh/home?authuser=0](https://sites.google.com/view/sankalpsharma/home?authuser=0)" target="_blank">Sankalp Sharma</a>)
+  (with <a href="https://sites.google.com/view/sankalpsharma/home?authuser=0" target="_blank">Sankalp Sharma</a>)
 </p>
 <details>
   <summary>
     Abstract | 
    <em> Draft Available on Request </em>
   </summary>
-  <p style="margin-top:0.5em; text-align: justify;">
+  <p class="research-abstract">
     We estimate the causal impact of the Hindu Succession Amendment Act (HSAA) of 2005 on daughters’ agricultural
 landownership in India using a difference-in-differences design that exploits religious variation in the law’s
 applicability. The reform granted Hindu, Sikh, and Jain women equal coparcenary inheritance rights, while Muslims
@@ -59,20 +57,15 @@ ownership patterns, but their substantive impact depends on institutional and hu
 meaningfully shift entrenched gender hierarchies
   </p>
 </details>
-<summary> 
- Presentations: ASREC 2026, World Bank Land and Property Research Conference 2026 
-</summary>
+<p class="research-meta"><em>Presentations:</em> ASREC 2026, World Bank Land and Property Research Conference 2026</p>
 
 
 ### Works in Progress 
-<ul>
-   <li>
-      Women's Mobility and Norm Spillovers in Rural Haryana (with <a href = "https://kalyanic.weebly.com/">Kalyani Chaudhuri</a> and <a href = "https://economics.uchicago.edu/directory/ragini-jain">Ragini Jain</a>)
-    </li>
-</ul>
-<summary> 
- Funding: The Weiss Fund, UChicago 
-</summary>
+
+<p class="research-paper-title">
+Women's Mobility and Norm Spillovers in Rural Haryana (with <a href = "https://kalyanic.weebly.com/">Kalyani Chaudhuri</a> and <a href = "https://economics.uchicago.edu/directory/ragini-jain">Ragini Jain</a>)
+</p>
+<p class="research-meta"><em>Funding:</em> The Weiss Fund, UChicago</p>
 
 ### Other Writing
 
@@ -100,4 +93,4 @@ meaningfully shift entrenched gender hierarchies
   </li>
 </ul>
 
-
+</div>
