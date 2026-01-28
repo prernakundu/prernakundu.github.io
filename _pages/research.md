@@ -7,7 +7,7 @@ author_profile: true
 
 <div class="research-page">
 
-### Publications
+<h2 class="research-section-title">Publications</h2>
 
 <p class="research-paper-title">
  Creating Cohesive Communities: A Youth Camp Experiment in India 
@@ -28,7 +28,7 @@ author_profile: true
 <p class="research-meta"><em>Presentations:</em> AECGD (ISI Delhi) 2023, Advances in Field Economics (UChicago) 2023</p>
 <p class="research-meta"><em>Funding:</em> JPAL Governance Initiative</p>
 
-### Working Papers
+<h2 class="research-section-title">Working Papers</h2>
 
 <p class="research-paper-title">
  Can Inheritance Reform Change Custom? Evidence on Female Land Ownership from India
@@ -60,14 +60,14 @@ meaningfully shift entrenched gender hierarchies
 <p class="research-meta"><em>Presentations:</em> ASREC 2026, World Bank Land and Property Research Conference 2026</p>
 
 
-### Works in Progress 
+<h2 class="research-section-title">Works in Progress</h2>
 
 <p class="research-paper-title">
 Women's Mobility and Norm Spillovers in Rural Haryana (with <a href = "https://kalyanic.weebly.com/">Kalyani Chaudhuri</a> and <a href = "https://economics.uchicago.edu/directory/ragini-jain">Ragini Jain</a>)
 </p>
 <p class="research-meta"><em>Funding:</em> The Weiss Fund, UChicago</p>
 
-### Other Writing
+<h2 class="research-section-title">Other Writing</h2>
 
 <ul>
  <li>
