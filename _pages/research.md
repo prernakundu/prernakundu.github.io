@@ -25,7 +25,7 @@ author_profile: true
     Non-family-based institutions for socializing young people may play a vital role in creating close-knit, inclusive communities. We study the potential for youth camps—integrating rituals, sports, and civics training—to strengthen intergroup cohesion. We randomly assigned Hindu and Muslim adolescent boys, from West Bengal, India, to 2-week camps or to a pure control arm. To isolate mechanisms, we cross-randomized collective rituals (such as singing the national anthem, wearing uniforms, chanting support during matches, and synchronous dancing) and the intensity of intergroup contact. We find that camps reduce ingroup bias, increase willingness to interact with outgroup members, and enhance psychological well-being. Campers continue to have twice as many outgroup friends than control participants 1 year after the camps ended. Meanwhile, additional camp elements have heterogeneous effects: rituals have more positive impacts for the Hindu majority than the Muslim minority, while higher intergroup contact backfires among Hindus but not Muslims. Our findings demonstrate that inclusive youth camps may be a powerful tool for bridging deep social divides. Yet, we also highlight the conceptual challenges in crafting optimal integrative camps that help all groups.
   </p>
 </details>
-<p class="research-meta"><em>Presentations:</em> AECGD (ISI Delhi) 2023, Advances in Field Economics (UChicago) 2023 
+<p class="research-meta"><em>Presentations:</em> AECGD (ISI Delhi) 2023, Advances in Field Economics (UChicago) 2023<br>
 <em>Funding:</em> JPAL Governance Initiative
 </p>
 
