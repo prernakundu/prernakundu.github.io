@@ -41,21 +41,7 @@ author_profile: true
    <em> Draft Available on Request </em>
   </summary>
   <p class="research-abstract">
-    We estimate the causal impact of the Hindu Succession Amendment Act (HSAA) of 2005 on daughters’ agricultural
-landownership in India using a difference-in-differences design that exploits religious variation in the law’s
-applicability. The reform granted Hindu, Sikh, and Jain women equal coparcenary inheritance rights, while Muslims
-and Christians remained unaffected. We analyze 1.36 million digitized land records from Haryana between
-2001 and 2023. Using natural language processing to infer the gender and religion of landowners and match siblings
-by paternal identifiers, we demonstrate that the HSAA has significantly increased the inclusion of daughters
-on land titles. The number of sisters listed per plot increased by 0.18, a 142% rise over the control mean, and the
-probability of any sister ownership increased by 1.4 percentage points (13%). Average sister ownership shares
-rose by 1.9 percentage points (33%), suggesting limited redistribution of control over assets. The increase in the
-number of sisters listed as owners holds even when comparing ownership changes within the same plot over time,
-while extensive margin and share outcomes appear to reflect broader shifts within religious groups rather than
-plot-level changes. Results were stronger in areas with higher overall literacy and better administrative infrastructure,
-but not systematically moderated by social norms. These findings suggest that legal reforms can alter formal
-ownership patterns, but their substantive impact depends on institutional and human capital capacity, and may not
-meaningfully shift entrenched gender hierarchies
+    We estimate the causal impact of the 2005 Hindu Succession Amendment Act on daughters' agricultural land ownership in India. We use a difference-in-differences design that exploits variation across religious groups in the law's applicability. The reform granted Hindu, Sikh, and Jain women equal inheritance rights, while Muslims and Christians remained unaffected. We analyze 1.36 million digitized land records from Haryana covering 2001 to 2023, and use natural language processing to infer the gender and religion of land owners, and match siblings. We find that the reform increased the inclusion of daughters on land titles, though effects were modest and fell short of gender parity. The number of sisters per plot increased by 0.18, a 142% increase from a baseline of 0.131 in the control group. This increase is robust to plot fixed effects. The probability of any sister owning a plot rose by 1.4 percentage points (13%). However, the share of sisters as a proportion of total owners increased by only 1.9 percentage points (33%), and the effect does not hold when comparing changes within the same plot over time. Effects were stronger in villages with higher literacy and better administrative capacity. Social norms as proxied by child sex ratios did not moderate treatment effects. Our findings demonstrate that while the reform succeeded in adding daughters to land records—achieving gains on the extensive margin—the absence of proportional increases in their ownership shares suggests families may have strategically complied by listing daughters without meaningfully redistributing control over land.
   </p>
 </details>
 <p class="research-meta"><em>Presentations:</em> ASREC 2026, World Bank Land and Property Research Conference 2026</p>
