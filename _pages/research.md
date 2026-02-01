@@ -32,7 +32,7 @@ author_profile: true
 <h2 class="research-section-title">Working Papers</h2>
 
 <p class="research-paper-title">
- Can Inheritance Reform Change Custom? Evidence on Female Land Ownership from India
+ Can Inheritance Reform Change Custom? Evidence on Female Land Ownership in India
   (with <a href="https://sites.google.com/view/sankalpsharma/home?authuser=0" target="_blank">Sankalp Sharma</a>)
 </p>
 <details>
