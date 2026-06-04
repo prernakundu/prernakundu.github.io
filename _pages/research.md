@@ -44,9 +44,9 @@ author_profile: true
     We estimate the causal impact of the 2005 Hindu Succession Amendment Act on daughters' agricultural land ownership in India. We use a difference-in-differences design that exploits variation across religious groups in the law's applicability. The reform granted Hindu, Sikh, and Jain women equal inheritance rights, while Muslims and Christians remained unaffected. We analyze 1.36 million digitized land records from Haryana covering 2001 to 2023, and use natural language processing to infer the gender and religion of land owners, and match siblings. We find that the reform increased the inclusion of daughters on land titles, though effects were modest and fell short of gender parity. The number of sisters per plot increased by 0.18, a 142% increase from a baseline of 0.131 in the control group. This increase is robust to plot fixed effects. The probability of any sister owning a plot rose by 1.4 percentage points (13%). However, the share of sisters as a proportion of total owners increased by only 1.9 percentage points (33%), and the effect does not hold when comparing changes within the same plot over time. Effects were stronger in villages with higher literacy and better administrative capacity. Social norms as proxied by child sex ratios did not moderate treatment effects. Our findings demonstrate that while the reform succeeded in adding daughters to land records—achieving gains on the extensive margin—the absence of proportional increases in their ownership shares suggests families may have strategically complied by listing daughters without meaningfully redistributing control over land.
   </p>
 </details>
-<p class="research-meta"><em>Presentations:</em> World Bank Land and Property Research Conference 2026, Canadian Economics Association (CEA) Conference 2026</p>
-<p class="research-meta"><em>Funding:</em> The Weiss Fund, UChicago</p>
-
+<p class="research-meta"><em>Presentations:</em> World Bank Land and Property Research Conference 2026, Canadian Economics Association (CEA) Conference 2026<br>
+<em>Funding:</em> The Weiss Fund, UChicago
+</p>
 
 <h2 class="research-section-title">Works in Progress</h2>
 
