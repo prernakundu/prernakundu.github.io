@@ -81,11 +81,19 @@ h1, h2, h3 { line-height: 1.25; margin: 0; }
 .intro-text p { margin: 0 0 1em; }
 .intro-text p:last-child { margin-bottom: 0; }
 
-.contact {
-  list-style: none; margin: 1.6em 0 0; padding: 0;
-  display: flex; flex-wrap: wrap; gap: 6px 18px;
-  font-family: var(--sans); font-size: 0.88rem;
+.icon-links {
+  list-style: none; margin: 14px 0 0; padding: 0;
+  display: flex; justify-content: space-between; width: 200px;
 }
+.icon-links a {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px; border: 1px solid var(--rule); border-radius: 50%;
+  color: var(--muted); transition: color 0.15s, border-color 0.15s, background 0.15s;
+}
+.icon-links a:hover {
+  color: var(--accent); border-color: var(--accent); background: var(--accent-soft); text-decoration: none;
+}
+.icon-links svg { width: 16px; height: 16px; }
 
 .aside {
   margin-top: 2.4em; padding: 14px 18px; background: var(--surface);
