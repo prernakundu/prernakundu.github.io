@@ -22,6 +22,8 @@ serves the files as they are (`.nojekyll` turns Jekyll off).
   Abstract button's `data-toggle` at that id.
 - **Update the CV:** replace both PDFs in `files/`.
 - **Change colours or fonts:** edit `:root` at the top of `assets/css/site.css`.
+  After any CSS change, bump the `?v=` number on the `site.css` link in every
+  page so browsers don't keep the old stylesheet.
 - **Update the "Updated" date:** it is in the footer of each page.
 
 ## Preview locally
